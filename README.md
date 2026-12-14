@@ -49,10 +49,10 @@
 
 <!-- BLOG-POST-LIST:START -->
 - [List of recipes](https://vinvapp.github.io/recipe/3000/03/01/List_of_recipes.html)
-- [Lieblingskekse: Sterntaler](https://vinvapp.github.io/recipe/2023/12/12/Lieblingskekse.html)
-- [Buttermilchkuchen Lydia](https://vinvapp.github.io/recipe/2023/11/04/Buttermilchkuchen-Lydia.html)
-- [Kürbissuppe von Mutti](https://vinvapp.github.io/recipe/2023/11/02/K%C3%BCrbissuppe-Mutti.html)
-- [Obazda Twesti](https://vinvapp.github.io/recipe/2023/11/02/Obazda-Twesti.html)
+- [Auberginen-Parmesan-Orzo &lpar;Lenny&rpar;](https://vinvapp.github.io/recipe/2026/09/23/Auberginen-Parmesan-Orzo-Lenny.html)
+- [Gorgi-Pilz-Risotto &lpar;Lenny&rpar;](https://vinvapp.github.io/recipe/2026/09/23/Gorgi-Pilz-Risotto-Lenny.html)
+- [Indisches Kokos-Dal &lpar;Lenny&rpar;](https://vinvapp.github.io/recipe/2026/09/23/Indisches-Kokos-Dal-Lenny.html)
+- [One-Pot-Kürbis-Pasta &lpar;Lenny&rpar;](https://vinvapp.github.io/recipe/2026/09/23/One-Pot-Kuerbis-Pasta-Lenny.html)
 <!-- BLOG-POST-LIST:END -->
 
 
